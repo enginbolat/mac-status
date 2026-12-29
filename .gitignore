@@ -1,0 +1,21 @@
+# Swift / SwiftPM
+.build/
+.swiftpm/
+
+# App bundle & build outputs
+build/
+DerivedData/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.dSYM
+*.dSYM.zip
+
+# macOS
+.DS_Store
+._*
+
